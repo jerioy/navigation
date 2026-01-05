@@ -1,0 +1,59 @@
+{
+  "categories": {
+    "开发": {
+      "description": "开发工具和资源",
+      "websites": [
+        { "name": "GitHub", "url": "https://github.com", "icon": "🐙" },
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com", "icon": "📚" },
+        { "name": "MDN Web Docs", "url": "https://developer.mozilla.org", "icon": "📖" },
+        { "name": "VS Code", "url": "https://code.visualstudio.com", "icon": "💻" },
+        { "name": "React", "url": "https://react.dev", "icon": "⚛️" },
+        { "name": "Vue.js", "url": "https://vuejs.org", "icon": "💚" }
+      ]
+    },
+    "设计": {
+      "description": "设计资源和灵感",
+      "websites": [
+        { "name": "Figma", "url": "https://figma.com", "icon": "🎨" },
+        { "name": "Dribbble", "url": "https://dribbble.com", "icon": "🏀" },
+        { "name": "Behance", "url": "https://behance.net", "icon": "🎭" },
+        { "name": "Adobe", "url": "https://adobe.com", "icon": "🖼️" },
+        { "name": "Unsplash", "url": "https://unsplash.com", "icon": "📸" },
+        { "name": "Pexels", "url": "https://pexels.com", "icon": "🌅" }
+      ]
+    },
+    "学习": {
+      "description": "在线学习平台",
+      "websites": [
+        { "name": "Coursera", "url": "https://coursera.org", "icon": "🎓" },
+        { "name": "Udemy", "url": "https://udemy.com", "icon": "📝" },
+        { "name": "慕课网", "url": "https://imooc.com", "icon": "🏫" },
+        { "name": "Khan Academy", "url": "https://khanacademy.org", "icon": "🎯" },
+        { "name": "Duolingo", "url": "https://duolingo.com", "icon": "🦉" },
+        { "name": "前端星球", "url": "https://qianduan.wiki", "icon": "🌐" }
+      ]
+    },
+    "内容": {
+      "description": "内容创意和社区",
+      "websites": [
+        { "name": "Medium", "url": "https://medium.com", "icon": "📰" },
+        { "name": "Dev.to", "url": "https://dev.to", "icon": "👨‍💻" },
+        { "name": "小红书", "url": "https://xiaohongshu.com", "icon": "❤️" },
+        { "name": "知乎", "url": "https://zhihu.com", "icon": "❓" },
+        { "name": "Twitter", "url": "https://twitter.com", "icon": "🐦" },
+        { "name": "小牛情报", "url": "https://getnews.info", "icon": "🗞️" }
+      ]
+    },
+    "工具": {
+      "description": "实用在线工具",
+      "websites": [
+        { "name": "ChatGPT", "url": "https://chat.openai.com", "icon": "🤖" },
+        { "name": "翻译", "url": "https://translate.google.com", "icon": "🌍" },
+        { "name": "正则表达式", "url": "https://regex101.com", "icon": "🔍" },
+        { "name": "JSON格式化", "url": "https://jsoncrack.com", "icon": "{ }" },
+        { "name": "Color Hunt", "url": "https://colorhunt.co", "icon": "🎨" },
+        { "name": "TinyPNG", "url": "https://tinypng.com", "icon": "🗜️" }
+      ]
+    }
+  }
+}
